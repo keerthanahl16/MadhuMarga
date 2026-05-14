@@ -108,7 +108,7 @@ _Add application screenshots here._
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/MadhuMarga.git
+git clone https://github.com/keerthanahl16/MadhuMarga.git
 ```
 
 2. Open project in Android Studio
